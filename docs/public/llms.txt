@@ -26,5 +26,15 @@
 ## 深度技术博客
 - [AI 占卜技术实现深度解析](https://docs.tianjiyao.com/blog/ai-fortune-telling): 从排盘结构化特征到有温度、有边界的自然语言解读
 - [八字算法详解：从天干地支到命盘生成](https://docs.tianjiyao.com/blog/bazi-algorithm): 节气定月、五虎遁/五鼠遁、早晚子时与藏干提取
-- [真太阳时校准与周易六爻装卦算法实战](https://docs.tianjiyao.com/blog/liuyao-and-solar-time): 均时差计算与二进制卦象、纳甲、世应、六亲建模
+- [真太阳时校准与周易六爻装卦算法实战](https://docs.tianjiyao.com/blog/liuyao-and-solar-time): 均时差计算与二进制卦象、纳甲、世应、六亲建模（附在线交互试算器）
+- [紫微斗数排盘算法详解：安星逻辑、五行局与飞星四化建模](https://docs.tianjiyao.com/blog/ziwei-algorithm): 十二宫模 12 算术、五行局定紫微星及飞星四化映射
+- [AI 看手相多模态管线与双人合盘匹配引擎的工程实现](https://docs.tianjiyao.com/blog/palmistry-and-hepan): 掌纹质量门控、结构化提取与去焦虑关系匹配建模
 - [SEO 优化策略：三站联动打造流量生态](https://docs.tianjiyao.com/blog/seo-strategy): 主站、Wiki 与 Docs 的关键词分工与转化漏斗设计
+
+## English Engineering Docs & RSS
+- [Tianjiyao Engineering Docs (EN)](https://docs.tianjiyao.com/en/): English entry portal for global developers
+- [System Architecture Overview (EN)](https://docs.tianjiyao.com/en/architecture/): Deterministic calculation + constrained AI synthesis
+- [Prompt Safety & Evaluation (EN)](https://docs.tianjiyao.com/en/architecture/prompt-safety-and-eval): 4-layer guardrail stack and regression rubrics
+- [True Solar Time & 6-Bit LiuYao Modeling (EN)](https://docs.tianjiyao.com/en/blog/liuyao-and-solar-time): TypeScript walkthrough with live interactive calculator
+- [Ziwei Doushu & Multimodal Palmistry (EN)](https://docs.tianjiyao.com/en/blog/ziwei-and-palmistry): Star placement math, palm feature gate, and compatibility engine
+- [RSS 2.0 Blog Feed](https://docs.tianjiyao.com/feed.xml): Syndicated updates for engineering blog posts

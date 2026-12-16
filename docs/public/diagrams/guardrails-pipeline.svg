@@ -1,0 +1,67 @@
+<svg width="1080" height="440" viewBox="0 0 1080 440" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141724"/>
+      <stop offset="100%" stop-color="#1f1b24"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e29b60"/>
+    </marker>
+  </defs>
+
+  <rect width="1080" height="440" rx="18" fill="url(#bg2)"/>
+  <text x="44" y="46" fill="#f7f3ed" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="21" font-weight="700">4-Layer LLM Safety &amp; Grounding Pipeline · 四层 AI 安全护栏流水线</text>
+  <text x="44" y="72" fill="#9da5bc" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13.5">Eliminating chart hallucinations, fatalistic overconfidence, and domain boundary violations</text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="106" width="224" height="270" rx="14" fill="#251f1e" stroke="#d98a4e" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="64" y="138" fill="#f3c196" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700">Layer 1 · 事实注入</text>
+  <text x="64" y="162" fill="#9da5bc" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="12">Deterministic Fact</text>
+  <text x="64" y="200" fill="#e6ddd3" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 纯代码算出四柱/卦象</text>
+  <text x="64" y="228" fill="#e6ddd3" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 附带真太阳时修正值</text>
+  <text x="64" y="256" fill="#e6ddd3" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 标出节气/子时边界态</text>
+  <text x="64" y="284" fill="#e6ddd3" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 禁止模型重新推算</text>
+  <rect x="64" y="320" width="184" height="34" rx="8" fill="#d98a4e" fill-opacity="0.16"/>
+  <text x="156" y="342" text-anchor="middle" fill="#f3c196" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="12.5" font-weight="600">防“编造排盘”</text>
+
+  <line x1="268" y1="241" x2="298" y2="241" stroke="#e29b60" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Step 2 -->
+  <rect x="304" y="106" width="224" height="270" rx="14" fill="#1d2236" stroke="#5f67ee" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="324" y="138" fill="#a8aeff" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700">Layer 2 · 资料分层</text>
+  <text x="324" y="162" fill="#9da5bc" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="12">Source Layering</text>
+  <text x="324" y="200" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• L1 典籍与公理规则</text>
+  <text x="324" y="228" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• L2 现代结构化框架</text>
+  <text x="324" y="256" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• L3 脱敏案例参考</text>
+  <text x="324" y="284" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 严格隔离流派防串台</text>
+  <rect x="324" y="320" width="184" height="34" rx="8" fill="#5f67ee" fill-opacity="0.18"/>
+  <text x="416" y="342" text-anchor="middle" fill="#b4b9ff" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="12.5" font-weight="600">防“资料污染”</text>
+
+  <line x1="528" y1="241" x2="558" y2="241" stroke="#e29b60" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Step 3 -->
+  <rect x="564" y="106" width="224" height="270" rx="14" fill="#1d2236" stroke="#5f67ee" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="584" y="138" fill="#a8aeff" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700">Layer 3 · 提示词边界</text>
+  <text x="584" y="162" fill="#9da5bc" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="12">Prompt Boundaries</text>
+  <text x="584" y="200" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 禁用宿命论恐吓词</text>
+  <text x="584" y="228" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 交界时辰显式提示</text>
+  <text x="584" y="256" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 医疗/法律/投资边界</text>
+  <text x="584" y="284" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 强调可执行自我认知</text>
+  <rect x="584" y="320" width="184" height="34" rx="8" fill="#5f67ee" fill-opacity="0.18"/>
+  <text x="676" y="342" text-anchor="middle" fill="#b4b9ff" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="12.5" font-weight="600">防“过度自信”</text>
+
+  <line x1="788" y1="241" x2="818" y2="241" stroke="#e29b60" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Step 4 -->
+  <rect x="824" y="106" width="212" height="270" rx="14" fill="#1b262a" stroke="#3c9d9b" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="844" y="138" fill="#7ad3cf" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700">Layer 4 · 校验与评测</text>
+  <text x="844" y="162" fill="#9da5bc" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="12">Validator &amp; Eval</text>
+  <text x="844" y="200" fill="#cbd5e1" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 摘要事实一致性比对</text>
+  <text x="844" y="228" fill="#cbd5e1" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 高敏危机词降级改写</text>
+  <text x="844" y="256" fill="#cbd5e1" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• 统一风险声明注入</text>
+  <text x="844" y="284" fill="#cbd5e1" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">• Failure Case Rubric</text>
+  <rect x="844" y="320" width="172" height="34" rx="8" fill="#3c9d9b" fill-opacity="0.18"/>
+  <text x="930" y="342" text-anchor="middle" fill="#7ad3cf" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="12.5" font-weight="600">线上稳定可控</text>
+
+  <text x="44" y="412" fill="#8d95ad" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="12.5">docs.tianjiyao.com/architecture/prompt-safety-and-eval · wiki.tianjiyao.com/ai/</text>
+</svg>

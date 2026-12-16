@@ -601,6 +601,6 @@ APPINSIGHTS_KEY=...
 
 ---
 
-::: tip 💡 想了解更多？
-查看 [Azure Functions 文档](https://docs.microsoft.com/azure/azure-functions/) 或 [技术博客](/blog/)。
+::: tip 💡 想了解更多与在线体验？
+查看 [Azure Functions 文档](https://learn.microsoft.com/azure/azure-functions/)、阅读 [技术博客](/blog/)，或直接访问 [天机爻主站](https://tianjiyao.com/zh?utm_source=docs&utm_medium=architecture&utm_campaign=backend) 体验线上服务响应效果。
 :::

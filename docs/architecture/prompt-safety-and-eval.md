@@ -23,6 +23,8 @@ description: AI 命理系统的 Prompt 边界设计、反幻觉与防恐吓护�
 
 ## 🛡️ 四层防线架构
 
+![四层 AI 安全护栏与反幻觉流水线](/diagrams/guardrails-pipeline.svg)
+
 ```
 用户输入（出生时间 / 问题上下文）
    │

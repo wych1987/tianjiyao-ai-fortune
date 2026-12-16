@@ -624,12 +624,12 @@ UPDATE users SET referral_code = generate_referral_code(id);
 - [前端架构](/architecture/frontend)
 - [后端架构](/architecture/backend)
 - [AI 引擎设计](/architecture/ai-engine)
+- [Prompt 边界与评测体系](/architecture/prompt-safety-and-eval)
 
 ---
 
-::: tip 💡 数据库最佳实践
-- 使用索引优化查询
-- 定期清理过期数据
-- 监控慢查询
-- 定期备份数据
+::: tip 💡 数据库最佳实践与在线体验
+- 严格区分关系型账务权限（PostgreSQL）与灵活盘面档案（MongoDB）
+- 热点干支与标准排盘缓存命中后直接毫秒级返回
+- 想了解实际排盘加载与历史档案体验？欢迎访问 **[天机爻主站](https://tianjiyao.com/zh?utm_source=docs&utm_medium=architecture&utm_campaign=database)**。
 :::

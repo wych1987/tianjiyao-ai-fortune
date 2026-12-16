@@ -27,4 +27,12 @@
 - 博客：AI 占卜技术实现深度解析: https://docs.tianjiyao.com/blog/ai-fortune-telling
 - 博客：八字算法详解: https://docs.tianjiyao.com/blog/bazi-algorithm
 - 博客：真太阳时与周易六爻装卦算法实战: https://docs.tianjiyao.com/blog/liuyao-and-solar-time
+- 博客：紫微斗数安星与四化飞星建模: https://docs.tianjiyao.com/blog/ziwei-algorithm
+- 博客：AI 看手相多模态管线与双人合盘匹配引擎: https://docs.tianjiyao.com/blog/palmistry-and-hepan
 - 博客：三站联动 SEO 优化策略: https://docs.tianjiyao.com/blog/seo-strategy
+- English Docs Portal: https://docs.tianjiyao.com/en/
+- English Architecture Overview: https://docs.tianjiyao.com/en/architecture/
+- English Prompt Safety & Eval: https://docs.tianjiyao.com/en/architecture/prompt-safety-and-eval
+- English True Solar Time & LiuYao: https://docs.tianjiyao.com/en/blog/liuyao-and-solar-time
+- English Ziwei & Palmistry: https://docs.tianjiyao.com/en/blog/ziwei-and-palmistry
+- RSS 2.0 Feed: https://docs.tianjiyao.com/feed.xml

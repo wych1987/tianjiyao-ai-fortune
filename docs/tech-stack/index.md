@@ -368,7 +368,7 @@ FOR VALUES FROM ('2025-01-01') TO ('2026-01-01');
 - [Next.js 文档](https://nextjs.org/docs)
 - [React 文档](https://react.dev/)
 - [TypeScript 文档](https://www.typescriptlang.org/docs/)
-- [Azure Functions 文档](https://docs.microsoft.com/azure/azure-functions/)
+- [Azure Functions 文档](https://learn.microsoft.com/azure/azure-functions/)
 - [Supabase 文档](https://supabase.com/docs)
 
 ### 推荐课程

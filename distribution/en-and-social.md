@@ -76,7 +76,8 @@ We enforce a four-layer guardrail stack:
 
 While the core SaaS product is closed-source (with no public API), we published our full engineering whitepapers, TypeScript charting patterns, AI guardrail specs, and multilingual SEO/GEO setup:
 
-- **Public Engineering Docs**: [https://docs.tianjiyao.com](https://docs.tianjiyao.com?utm_source=devto&utm_medium=post&utm_campaign=en_architecture)
+- **Public English Engineering Docs**: [https://docs.tianjiyao.com/en/](https://docs.tianjiyao.com/en/?utm_source=devto&utm_medium=post&utm_campaign=en_architecture)
+- **Interactive True Solar Time Calculator & LiuYao Code**: [https://docs.tianjiyao.com/en/blog/liuyao-and-solar-time](https://docs.tianjiyao.com/en/blog/liuyao-and-solar-time?utm_source=devto&utm_medium=post&utm_campaign=en_architecture)
 - **GitHub Docs Repo**: [https://github.com/wych1987/tianjiyao-ai-fortune](https://github.com/wych1987/tianjiyao-ai-fortune)
 - **Live Multilingual App (EN / 中文)**: [https://tianjiyao.com/en](https://tianjiyao.com/en?utm_source=devto&utm_medium=post&utm_campaign=en_architecture)
 
@@ -110,14 +111,14 @@ Feedback on the astronomical math or evaluation rubric design is always welcome!
   >
   > Moving lines become a bitmask, so the changed hexagram is literally `base ^ movingMask`, and Eight Palaces / Shi-Ying lines derive cleanly via XOR transitions.
   >
-  > Full TS code here: https://docs.tianjiyao.com/blog/liuyao-and-solar-time
+  > Full TS code + interactive calculator here: https://docs.tianjiyao.com/en/blog/liuyao-and-solar-time
 
 - **Tweet 4/5 (AI Guardrails):**
   > 3/ In sensitive lifestyle domains, guardrails > hype.
   >
   > We layer classical rules (`L1`) over stylistic examples (`L3`), ban fatalistic scare phrasing, flag boundary birth hours honestly, and run regression rubrics against adversarial prompts.
   >
-  > Spec: https://docs.tianjiyao.com/architecture/prompt-safety-and-eval
+  > Spec: https://docs.tianjiyao.com/en/architecture/prompt-safety-and-eval
 
 - **Tweet 5/5 (CTA):**
   > 4/ Our core SaaS is closed-source, but we opened our full engineering docs & SEO/GEO playbook (`llms.txt`, `zh`/`zh-TW`/`en` routing, 3-site ecosystem).
@@ -150,7 +151,7 @@ Hi everyone,
 
 Over the past year we built **Tianjiyao** (`https://tianjiyao.com/en?utm_source=reddit&utm_medium=post&utm_campaign=sideproject`), a multilingual web platform (English, Simplified & Traditional Chinese) for BaZi (Four Pillars), I Ching (LiuYao), Ziwei Doushu, and Tarot readings.
 
-While the main SaaS app is closed-source, I kept getting questions about how we avoid "LLM chart hallucinations" and handle sensitive lifestyle prompts responsibly—so we cleaned up and published our engineering whitepapers & documentation site (`https://docs.tianjiyao.com`, GitHub repo: `https://github.com/wych1987/tianjiyao-ai-fortune`).
+While the main SaaS app is closed-source, I kept getting questions about how we avoid "LLM chart hallucinations" and handle sensitive lifestyle prompts responsibly—so we cleaned up and published our English engineering whitepapers & documentation site (`https://docs.tianjiyao.com/en/`, GitHub repo: `https://github.com/wych1987/tianjiyao-ai-fortune`).
 
 **Key engineering takeaways documented inside:**
 - **Deterministic Astronomy First**: Standard clock time fails for BaZi. Our TS calculation layer handles longitude offsets, Spencer's Equation of Time, historical DST, and 24 solar-term ecliptic longitudes before the LLM ever sees anything.

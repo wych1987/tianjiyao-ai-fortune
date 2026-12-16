@@ -10,9 +10,15 @@
 [![Live App](https://img.shields.io/badge/live-tianjiyao.com-d98a4e)](https://tianjiyao.com/zh?utm_source=github&utm_medium=readme&utm_campaign=repo_badge)
 [![License](https://img.shields.io/badge/docs%20license-MIT-green)](https://github.com/wych1987/tianjiyao-ai-fortune/blob/main/LICENSE)
 
-[🌐 在线体验主站](https://tianjiyao.com/zh?utm_source=github&utm_medium=readme&utm_campaign=hero_nav) · [📚 技术文档站](https://docs.tianjiyao.com) · [📖 命理百科 Wiki](https://wiki.tianjiyao.com) · [💬 讨论与反馈](https://github.com/wych1987/tianjiyao-ai-fortune/issues)
+[🌐 在线体验主站](https://tianjiyao.com/zh?utm_source=github&utm_medium=readme&utm_campaign=hero_nav) · [📚 技术文档站](https://docs.tianjiyao.com) · [🌍 English Docs](https://docs.tianjiyao.com/en/) · [📖 命理百科 Wiki](https://wiki.tianjiyao.com) · [💬 讨论与反馈](https://github.com/wych1987/tianjiyao-ai-fortune/discussions)
 
 [简体中文 🇨🇳](./README.md) | [English 🌍](./README.en.md)
+
+<p align="center">
+  <a href="https://tianjiyao.com/zh?utm_source=github&utm_medium=readme&utm_campaign=preview_banner">
+    <img src="./docs/public/images/tianjiyao-preview.png" alt="天机爻 AI 命理分析平台预览" width="760" />
+  </a>
+</p>
 
 </div>
 
@@ -72,30 +78,9 @@
 
 ## ⚙️ 核心工程设计亮点
 
-```
-┌──────────────────────────────────────────────────────────────────────┐
-│                   用户端（Web / Mobile / 简·繁·英）                   │
-└──────────────────────────────────┬───────────────────────────────────┘
-                                   │
-                                   ▼
-┌──────────────────────────────────────────────────────────────────────┐
-│          前端与边缘层：Next.js (App Router · SSR/SSG) + CDN          │
-└──────────────────────────────────┬───────────────────────────────────┘
-                                   │
-          ┌────────────────────────┴────────────────────────┐
-          ▼                                                 ▼
-┌───────────────────────────┐               ┌───────────────────────────┐
-│   确定性排盘计算引擎       │               │   AI 解读与安全护栏引擎    │
-│ • 真太阳时 & 经度修正      │               │ • 资料分层 & 知识检索     │
-│ • 节气交接 & 四柱八字      ├──────────────►│ • Prompt 边界 & 反恐吓约束 │
-│ • 六爻纳甲 & 紫微安星      │  结构化盘面    │ • 流式输出 & 人工评测集    │
-└───────────────────────────┘               └──────────────┬────────────┘
-                                                           │
-                                                           ▼
-┌──────────────────────────────────────────────────────────────────────┐
-│      存储与缓存层：PostgreSQL (Supabase) · MongoDB · Redis Cache      │
-└──────────────────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="./docs/public/diagrams/architecture-overview.svg" alt="天机爻确定性排盘与 AI 解读解耦架构" width="820" />
+</p>
 
 - **前后端与边缘加速**：Next.js SSR/SSG 兼顾复杂交互体验与搜索引擎抓取，配合 Cloudflare CDN 实现全球低延迟访问。
 - **确定性内核优先**：四柱、节气、真太阳时、六十四卦二进制映射、紫微星曜均在代码层做单元测试验证。
@@ -132,11 +117,16 @@
 - [排盘算法与真太阳时校准](https://docs.tianjiyao.com/tech-stack/metaphysics-algorithms) — 历法、节气、经度时差与多术数统一抽象
 - [多语言路由与 SEO/GEO 工程](https://docs.tianjiyao.com/tech-stack/seo-and-geo) — 简繁英架构、`hreflang`、JSON-LD 与 `llms.txt` 实践
 
-### 3. 深度技术博客
+### 3. 深度技术博客（支持 [RSS 订阅](https://docs.tianjiyao.com/feed.xml)）
+- [真太阳时校准与周易六爻装卦算法实战](https://docs.tianjiyao.com/blog/liuyao-and-solar-time)（含**在线交互真太阳时试算器**）
+- [紫微斗数排盘算法详解：安星逻辑、五行局与飞星四化建模](https://docs.tianjiyao.com/blog/ziwei-algorithm)
+- [AI 看手相多模态管线与双人合盘匹配引擎的工程实现](https://docs.tianjiyao.com/blog/palmistry-and-hepan)
 - [AI 占卜技术实现深度解析](https://docs.tianjiyao.com/blog/ai-fortune-telling)
 - [八字算法详解：从天干地支到命盘生成](https://docs.tianjiyao.com/blog/bazi-algorithm)
-- [真太阳时校准与周易六爻装卦算法实战](https://docs.tianjiyao.com/blog/liuyao-and-solar-time)
 - [SEO 优化策略：三站联动打造流量生态](https://docs.tianjiyao.com/blog/seo-strategy)
+
+### 4. 英文技术文档（English Docs）
+- [Tianjiyao Engineering Docs (EN)](https://docs.tianjiyao.com/en/) · [True Solar Time & 6-Bit LiuYao](https://docs.tianjiyao.com/en/blog/liuyao-and-solar-time) · [Prompt Safety & Eval](https://docs.tianjiyao.com/en/architecture/prompt-safety-and-eval)
 
 ---
 

@@ -36,7 +36,9 @@ description: 拆解天机爻多术数排盘内核的工程抽象：生辰八字�
       • 供八字节气定月、六爻起卦日辰、紫微定局使用
 ```
 
-> 相关实操工具已上线主站：[四柱推算器（含真太阳时校准）](https://tianjiyao.com/zh/bazi/four-pillars-calculator?utm_source=docs&utm_medium=tech_stack&utm_campaign=metaphysics_algorithms)。
+> 相关实操工具已上线主站：[四柱推算器（含真太阳时校准）](https://tianjiyao.com/zh/bazi/four-pillars-calculator?utm_source=docs&utm_medium=tech_stack&utm_campaign=metaphysics_algorithms)。也可直接在下方交互试算各地真太阳时偏差：
+
+<TrueSolarTimeCalculator />
 
 ---
 

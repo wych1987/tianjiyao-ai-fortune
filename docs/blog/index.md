@@ -15,11 +15,29 @@ description: 天机爻技术博客，集中收录 AI 命理平台的算法实现
 ## 📚 精选文章
 
 ### [真太阳时校准与周易六爻装卦算法实战](/blog/liuyao-and-solar-time)
-**2026-12-16** · 14 分钟阅读
+**2026-12-16** · 14 分钟阅读 · **含在线交互试算器**
 
-从天文均时差与经度偏移出发实现真太阳时校准，并用 TypeScript 位运算与查表模型完整拆解六爻纳甲、八宫、世应与六亲装卦逻辑。
+从天文均时差与经度偏移出发实现真太阳时校准（文内可直接在线试算各城市时差），并用 TypeScript 位运算与查表模型完整拆解六爻纳甲、八宫、世应与六亲装卦逻辑。
 
 **标签：** `真太阳时` `六爻算法` `TypeScript` `天文历法`
+
+---
+
+### [紫微斗数排盘算法详解：安星逻辑、五行局与飞星四化建模](/blog/ziwei-algorithm)
+**2026-12-16** · 13 分钟阅读
+
+拆解农历闰月边界、十二宫模 12 算术与三方四正、五行局整除补商求紫微落宫、天府对称轴以及十天干飞星四化映射。
+
+**标签：** `紫微斗数` `排盘算法` `四化飞星` `TypeScript`
+
+---
+
+### [AI 看手相多模态管线与双人合盘匹配引擎的工程实现](/blog/palmistry-and-hepan)
+**2026-12-16** · 11 分钟阅读
+
+深入介绍 AI 手相的质量前置门控与结构化 Feature Schema，以及双人合盘（Hepan）如何避免恐吓打分、构建建设性的关系沟通分析。
+
+**标签：** `多模态 AI` `看手相` `合盘分析` `安全护栏`
 
 ---
 
@@ -61,6 +79,7 @@ description: 天机爻技术博客，集中收录 AI 命理平台的算法实现
 
 - 🐦 关注 [Twitter / X @tianjiyao_ai](https://x.com/tianjiyao_ai)
 - 🔗 关注 [GitHub 仓库](https://github.com/wych1987/tianjiyao-ai-fortune)
+- 📡 订阅 [RSS Feed](https://docs.tianjiyao.com/feed.xml)
 - 💬 参与 [GitHub Discussions](https://github.com/wych1987/tianjiyao-ai-fortune/discussions)
 - 📧 联系邮箱：`contact@tianjiyao.com`
 

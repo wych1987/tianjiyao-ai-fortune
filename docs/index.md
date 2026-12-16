@@ -80,8 +80,14 @@ features:
 
 **天机爻（[tianjiyao.com](https://tianjiyao.com/zh?utm_source=docs&utm_medium=home&utm_campaign=about_section)）** 是一个将传统东方术数与现代 AI 技术结合的在线分析平台，线上提供**生辰八字排盘、四柱干支推算、周易六爻起卦、紫微斗数、塔罗牌占卜、合盘分析、AI 看手相、解梦与在线取名**等服务。
 
+<p align="center">
+  <a href="https://tianjiyao.com/zh?utm_source=docs&utm_medium=home&utm_campaign=preview_banner" target="_blank">
+    <img src="/images/tianjiyao-preview.png" alt="天机爻 AI 命理平台预览" style="border-radius: 12px; max-width: 760px; width: 100%; border: 1px solid rgba(226, 155, 96, 0.35);" />
+  </a>
+</p>
+
 > [!NOTE] 公开边界说明
-> 主站核心业务代码为闭源商业运营，当前**未对外提供开放 API**。本站点（`docs.tianjiyao.com`）与对应的 [GitHub 文档仓库](https://github.com/wych1987/tianjiyao-ai-fortune) 旨在公开分享天机爻的技术架构、算法设计与 AI 工程实践。
+> 主站核心业务代码为闭源商业运营，当前**未对外提供开放 API**。本站点（`docs.tianjiyao.com`）与对应的 [GitHub 文档仓库](https://github.com/wych1987/tianjiyao-ai-fortune) 旨在公开分享天机爻的技术架构、算法设计与 AI 工程实践（亦提供 [English Docs](/en/) 英文导览与 [RSS 订阅](https://docs.tianjiyao.com/feed.xml)）。
 
 ### 三站生态分工
 

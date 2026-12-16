@@ -68,7 +68,7 @@ ai-metaphysics bazi ziwei-doushu i-ching liuyao true-solar-time llm-guardrails p
 - **Tagline (≤ 60 chars)**: `AI-Powered BaZi, I Ching & Tarot with True Solar Time`
 - **Short Description (≤ 160 chars)**: `Online Chinese metaphysics & Tarot platform combining deterministic astronomical charting (BaZi, LiuYao, Ziwei) with safety-bounded AI interpretations.`
 - **Target URL**: `https://tianjiyao.com/en?utm_source=directory&utm_medium=referral&utm_campaign=ai_directories`
-- **Docs / Technical Reference URL**: `https://docs.tianjiyao.com`
+- **Docs / Technical Reference URL**: `https://docs.tianjiyao.com/en/`
 - **Pricing Model**: `Freemium` *(按主站实际免费体验 + 深度功能节奏填写；若不确定是否有付费墙可写 Free to try / Freemium)*
 - **Categories**: `Lifestyle`, `AI Assistant`, `Spirituality / Wellness`, `Productivity / Culture`
 - **Detailed Description (~120 words)**:

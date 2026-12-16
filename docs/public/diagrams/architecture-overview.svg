@@ -1,0 +1,72 @@
+<svg width="1080" height="580" viewBox="0 0 1080 580" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131622"/>
+      <stop offset="100%" stop-color="#1c1922"/>
+    </linearGradient>
+    <linearGradient id="accentCopper" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d98a4e"/>
+      <stop offset="100%" stop-color="#e5b17e"/>
+    </linearGradient>
+    <linearGradient id="accentIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5f67ee"/>
+      <stop offset="100%" stop-color="#8b92ff"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b92a8"/>
+    </marker>
+    <marker id="arrowCopper" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e29b60"/>
+    </marker>
+  </defs>
+
+  <rect width="1080" height="580" rx="18" fill="url(#bg)"/>
+  <text x="44" y="48" fill="#f7f3ed" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="22" font-weight="700">Tianjiyao System Architecture · 确定性排盘与 AI 解读解耦架构</text>
+  <text x="44" y="74" fill="#9da5bc" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="14">Deterministic Charting Engine + Constrained LLM Synthesis + Multi-Layer Persistence</text>
+
+  <!-- Layer 1: Edge & Frontend -->
+  <rect x="44" y="102" width="992" height="84" rx="12" fill="#202538" stroke="#5f67ee" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="68" y="132" fill="#9ea5ff" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="15" font-weight="700">EDGE &amp; FRONTEND LAYER · 前端与边缘路由（zh / zh-TW / en）</text>
+  <text x="68" y="160" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="14">Cloudflare CDN  →  Next.js App Router (SSR / SSG)  →  BaZi · LiuYao · Ziwei · Tarot · Palmistry · Hepan</text>
+
+  <!-- Arrows down -->
+  <line x1="290" y1="186" x2="290" y2="226" stroke="#8b92a8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="790" y1="186" x2="790" y2="226" stroke="#8b92a8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 2 Left: Deterministic Engine -->
+  <rect x="44" y="232" width="460" height="176" rx="14" fill="#241e1d" stroke="#d98a4e" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="68" y="264" fill="#f3c196" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" font-weight="700">1. 确定性历法与排盘内核 (Pure Code)</text>
+  <text x="68" y="294" fill="#e6ddd3" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13.5">• 天文校准：经度差 (4m/deg) + Spencer 均时差 + 历史夏令时</text>
+  <text x="68" y="320" fill="#e6ddd3" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13.5">• 八字内核：太阳黄经 24 节气、早晚子时、五虎遁/五鼠遁、大运</text>
+  <text x="68" y="346" fill="#e6ddd3" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13.5">• 六爻内核：6-bit 卦象掩码、异或变卦、八宫世应与京房纳甲</text>
+  <text x="68" y="372" fill="#e6ddd3" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13.5">• 紫微与塔罗：五行局安星、四化飞星、78 张牌阵槽位映射</text>
+
+  <!-- Arrow from Left to Right -->
+  <line x1="504" y1="320" x2="570" y2="320" stroke="#e29b60" stroke-width="2.2" marker-end="url(#arrowCopper)"/>
+  <text x="537" y="308" text-anchor="middle" fill="#f3c196" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="11.5" font-weight="600">JSON</text>
+
+  <!-- Layer 2 Right: AI Engine & Guardrails -->
+  <rect x="576" y="232" width="460" height="176" rx="14" fill="#1d2236" stroke="#6f77f5" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="600" y="264" fill="#b4b9ff" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="16" font-weight="700">2. AI 解读与安全护栏层 (Constrained LLM)</text>
+  <text x="600" y="294" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13.5">• 禁止重算：LLM 仅读取不可篡改的 ChartFact JSON</text>
+  <text x="600" y="320" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13.5">• 资料分层：L1 典籍规则严格优先于 L2 框架与 L3 案例</text>
+  <text x="600" y="346" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13.5">• 安全边界：去恐吓约束 + 交界时辰诚实提示 + 高风险拦截</text>
+  <text x="600" y="372" fill="#d9deec" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13.5">• 评测驱动：Failure Case 回归评测集 + SSE 流式输出</text>
+
+  <!-- Arrows down to Storage -->
+  <line x1="290" y1="408" x2="290" y2="448" stroke="#8b92a8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="790" y1="408" x2="790" y2="448" stroke="#8b92a8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 3: Storage & Ecosystem -->
+  <rect x="44" y="454" width="316" height="86" rx="12" fill="#1b242c" stroke="#3c9d9b" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="64" y="484" fill="#7ad3cf" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="14.5" font-weight="700">PostgreSQL (Supabase)</text>
+  <text x="64" y="510" fill="#cbd5e1" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">用户体系 · 权限配额 · 订单与审计</text>
+
+  <rect x="382" y="454" width="316" height="86" rx="12" fill="#1b242c" stroke="#3c9d9b" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="402" y="484" fill="#7ad3cf" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="14.5" font-weight="700">MongoDB &amp; Vector Index</text>
+  <text x="402" y="510" fill="#cbd5e1" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">历史命盘档案 · 多轮对话 · 知识检索</text>
+
+  <rect x="720" y="454" width="316" height="86" rx="12" fill="#1b242c" stroke="#3c9d9b" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="740" y="484" fill="#7ad3cf" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="14.5" font-weight="700">Redis Cache &amp; Observability</text>
+  <text x="740" y="510" fill="#cbd5e1" font-family="Hiragino Sans GB, Heiti SC, sans-serif" font-size="13">热点排盘缓存 · 限流 · 错误与延迟监控</text>
+</svg>

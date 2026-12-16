@@ -10,9 +10,15 @@
 [![Live App](https://img.shields.io/badge/live-tianjiyao.com-d98a4e)](https://tianjiyao.com/en?utm_source=github&utm_medium=readme_en&utm_campaign=repo_badge)
 [![License](https://img.shields.io/badge/docs%20license-MIT-green)](https://github.com/wych1987/tianjiyao-ai-fortune/blob/main/LICENSE)
 
-[🌐 Live App (EN)](https://tianjiyao.com/en?utm_source=github&utm_medium=readme_en&utm_campaign=hero_nav) · [📚 Engineering Docs](https://docs.tianjiyao.com) · [📖 Metaphysics Wiki](https://wiki.tianjiyao.com) · [💬 Discussions](https://github.com/wych1987/tianjiyao-ai-fortune/discussions)
+[🌐 Live App (EN)](https://tianjiyao.com/en?utm_source=github&utm_medium=readme_en&utm_campaign=hero_nav) · [📚 Engineering Docs (EN)](https://docs.tianjiyao.com/en/) · [📖 Metaphysics Wiki](https://wiki.tianjiyao.com) · [💬 Discussions](https://github.com/wych1987/tianjiyao-ai-fortune/discussions)
 
 [English 🌍](./README.en.md) | [简体中文 🇨🇳](./README.md)
+
+<p align="center">
+  <a href="https://tianjiyao.com/en?utm_source=github&utm_medium=readme_en&utm_campaign=preview_banner">
+    <img src="./docs/public/images/tianjiyao-preview.png" alt="Tianjiyao AI Metaphysics Platform Preview" width="760" />
+  </a>
+</p>
 
 </div>
 
@@ -57,30 +63,9 @@ Our core architectural principle is **Deterministic Charting + Constrained AI In
 
 ## ⚙️ Engineering Highlights
 
-```
-┌──────────────────────────────────────────────────────────────────────┐
-│            User Layer (Web / Mobile · EN / zh-CN / zh-TW)            │
-└──────────────────────────────────┬───────────────────────────────────┘
-                                   │
-                                   ▼
-┌──────────────────────────────────────────────────────────────────────┐
-│       Frontend & Edge: Next.js (App Router · SSR/SSG) + CDN          │
-└──────────────────────────────────┬───────────────────────────────────┘
-                                   │
-          ┌────────────────────────┴────────────────────────┐
-          ▼                                                 ▼
-┌───────────────────────────┐               ┌───────────────────────────┐
-│  Deterministic Engines    │               │  AI Guardrail & Eval Layer│
-│ • True Solar Time & Lon.  │               │ • Source Layering & RAG   │
-│ • Solar Terms & BaZi      ├──────────────►│ • Anti-Doomsday Prompts   │
-│ • LiuYao Najia & Ziwei    │  Chart JSON   │ • Streaming & Rubrics     │
-└───────────────────────────┘               └──────────────┬────────────┘
-                                                           │
-                                                           ▼
-┌──────────────────────────────────────────────────────────────────────┐
-│       Data & Cache: PostgreSQL (Supabase) · MongoDB · Redis          │
-└──────────────────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="./docs/public/diagrams/architecture-overview.svg" alt="Tianjiyao System Architecture Overview" width="820" />
+</p>
 
 - **Zero Chart Hallucination**: Separating astronomical calculation (Equation of Time, longitude offset, solar terms, hexagram bitmasks) from LLM synthesis guarantees 100% reproducible charts.
 - **Safety & Evaluation Discipline**: Prompt boundary specs prevent absolute fatalistic claims, medical/legal/financial advice, and model overconfidence, backed by failure-case evaluation rubrics.
@@ -100,23 +85,21 @@ Our core architectural principle is **Deterministic Charting + Constrained AI In
 
 ## 📚 Documentation Index
 
-*(Note: The documentation site on `docs.tianjiyao.com` is primarily authored in Chinese.)*
+Explore the **English documentation portal at [docs.tianjiyao.com/en/](https://docs.tianjiyao.com/en/)** (and full Chinese archive at [docs.tianjiyao.com](https://docs.tianjiyao.com) · [RSS Feed](https://docs.tianjiyao.com/feed.xml)):
 
-- **Architecture & AI Engineering**
-  - [System Architecture Overview](https://docs.tianjiyao.com/architecture/)
+- **English Core Pages (`/en/`)**
+  - [English Docs Home](https://docs.tianjiyao.com/en/)
+  - [System Architecture Overview](https://docs.tianjiyao.com/en/architecture/)
+  - [Prompt Boundaries, Safety Guardrails & Evaluation](https://docs.tianjiyao.com/en/architecture/prompt-safety-and-eval)
+  - [Astronomical Charting & True Solar Time Engineering](https://docs.tianjiyao.com/en/tech-stack/metaphysics-algorithms) *(with interactive calculator)*
+  - [True Solar Time & 6-Bit I Ching (LiuYao) Modeling](https://docs.tianjiyao.com/en/blog/liuyao-and-solar-time)
+  - [Ziwei Doushu Star Placement & Multimodal Palmistry](https://docs.tianjiyao.com/en/blog/ziwei-and-palmistry)
+- **Additional Deep-Dive Technical Docs (Chinese)**
   - [Frontend Architecture (Next.js SSR/SSG)](https://docs.tianjiyao.com/architecture/frontend)
   - [Backend Architecture (Serverless)](https://docs.tianjiyao.com/architecture/backend)
   - [AI Engine Design](https://docs.tianjiyao.com/architecture/ai-engine)
-  - [Prompt Boundaries, Safety Guardrails & Evaluation](https://docs.tianjiyao.com/architecture/prompt-safety-and-eval)
   - [Database & Caching Architecture](https://docs.tianjiyao.com/architecture/database)
-- **Tech Stack & Specialized Engineering**
-  - [Full-Stack Selection & ADRs](https://docs.tianjiyao.com/tech-stack/)
-  - [Metaphysics Charting & True Solar Time Engineering](https://docs.tianjiyao.com/tech-stack/metaphysics-algorithms)
   - [Multilingual Routing, SEO & GEO](https://docs.tianjiyao.com/tech-stack/seo-and-geo)
-- **Engineering Blog**
-  - [Deep Dive into AI Fortune-Telling Architecture](https://docs.tianjiyao.com/blog/ai-fortune-telling)
-  - [BaZi Algorithm Explained](https://docs.tianjiyao.com/blog/bazi-algorithm)
-  - [True Solar Time & LiuYao Hexagram Modeling](https://docs.tianjiyao.com/blog/liuyao-and-solar-time)
   - [Three-Site SEO & Traffic Strategy](https://docs.tianjiyao.com/blog/seo-strategy)
 
 ---
