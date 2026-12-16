@@ -402,10 +402,10 @@ FOR VALUES FROM ('2025-01-01') TO ('2026-01-01');
 
 ## 下一步
 
+- [排盘算法与真太阳时校准](/tech-stack/metaphysics-algorithms)
+- [多语言与 SEO/GEO 工程](/tech-stack/seo-and-geo)
 - [系统架构](/architecture/)
-- [前端架构](/architecture/frontend)
-- [后端架构](/architecture/backend)
-- [AI 引擎设计](/architecture/ai-engine)
+- [Prompt 边界与评测体系](/architecture/prompt-safety-and-eval)
 
 ---
 

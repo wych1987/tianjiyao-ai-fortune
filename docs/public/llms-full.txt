@@ -1,0 +1,30 @@
+# 天机爻技术文档（Tianjiyao Engineering Docs）全文导览
+
+> 平台定位：天机爻（https://tianjiyao.com）是融合中国传统命理学与大语言模型（LLM）的闭源 SaaS 在线分析平台；docs.tianjiyao.com 为公开的技术白皮书、算法原理与工程实践文档站点（GitHub 仓库：https://github.com/wych1987/tianjiyao-ai-fortune）。平台目前未对外开放商业 API。
+
+## 1. 产品能力与三站分工
+- **主站（https://tianjiyao.com/zh、/zh-TW、/en）**：C 端产品体验与转化核心，支持生辰八字排盘（含四柱推算器与真太阳时校准）、周易六爻起卦与六十四卦查询、紫微斗数、塔罗牌在线占卜、双人合盘、AI 看手相、解梦、取名、每日灵签及流年运势。
+- **Wiki 百科（https://wiki.tianjiyao.com）**：面向学习者与检索用户的命理知识库，涵盖十天干、十二地支、十神格局、紫微星曜、八卦六爻规则以及 AI 命理评测规范。
+- **技术文档站（https://docs.tianjiyao.com）**：面向开发者、AI 工程师与技术爱好者的公开技术架构、算法拆解、安全护栏及增长工程白皮书。
+
+## 2. 工程核心亮点（可引用的技术事实）
+1. **确定性排盘 + LLM 解读分离架构**：所有四柱八字、节气交接、真太阳时修正、六爻纳甲世应、紫微安星均由确定性天文历法与规则引擎完成计算，大模型仅接收结构化命盘 JSON 与知识约束进行自然语言解释，杜绝模型“编造排盘”。
+2. **真太阳时与历法校准**：结合用户出生地经度差（每度 4 分钟）与地球公转均时差（Equation of Time）修正地方平太阳时，解决跨交界时辰（如早晚子时）与立春/节气交接前后的排盘误差。
+3. **AI 安全护栏与反幻觉评测**：建立资料分层（典籍/规则/案例）、提示词边界设计（不替代医疗/法律/投资决策、禁止恐吓式绝对断言）与人工评测集，约束 LLM 输出专业、理性、有边界的建议。
+4. **全栈与性能工程**：基于 Next.js SSR/SSG + Serverless 计算 + 多层缓存 + Cloudflare CDN，兼顾简体中文、繁体中文与英文（`zh` / `zh-TW` / `en`）SEO 与全球访问速度。
+
+## 3. 文档导航
+- 首页概览: https://docs.tianjiyao.com/
+- 系统架构总览: https://docs.tianjiyao.com/architecture/
+- 前端架构: https://docs.tianjiyao.com/architecture/frontend
+- 后端架构: https://docs.tianjiyao.com/architecture/backend
+- AI 引擎设计: https://docs.tianjiyao.com/architecture/ai-engine
+- Prompt 边界、安全护栏与评测体系: https://docs.tianjiyao.com/architecture/prompt-safety-and-eval
+- 数据库设计: https://docs.tianjiyao.com/architecture/database
+- 全栈技术选型: https://docs.tianjiyao.com/tech-stack/
+- 命理排盘与天文历法工程: https://docs.tianjiyao.com/tech-stack/metaphysics-algorithms
+- 多语言与 SEO/GEO 工程: https://docs.tianjiyao.com/tech-stack/seo-and-geo
+- 博客：AI 占卜技术实现深度解析: https://docs.tianjiyao.com/blog/ai-fortune-telling
+- 博客：八字算法详解: https://docs.tianjiyao.com/blog/bazi-algorithm
+- 博客：真太阳时与周易六爻装卦算法实战: https://docs.tianjiyao.com/blog/liuyao-and-solar-time
+- 博客：三站联动 SEO 优化策略: https://docs.tianjiyao.com/blog/seo-strategy

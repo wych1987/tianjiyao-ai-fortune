@@ -257,8 +257,8 @@ export default function RootLayout({ children }) {
   return (
     <html>
       <head>
-        <link rel="preconnect" href="https://api.tianjiyao.com" />
-        <link rel="dns-prefetch" href="https://cdn.tianjiyao.com" />
+        <link rel="preconnect" href="https://tianjiyao.com" />
+        <link rel="dns-prefetch" href="https://wiki.tianjiyao.com" />
       </head>
       <body>{children}</body>
     </html>
@@ -281,7 +281,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: '八字排盘 - 天机爻',
     description: '免费在线八字排盘，AI 智能解读',
-    url: 'https://www.tianjiyao.com/bazi',
+    url: 'https://tianjiyao.com/zh/bazi',
     images: ['/og-bazi.png'],
   },
 };
@@ -444,6 +444,6 @@ export default nextConfig;
 
 ---
 
-::: tip 💡 技术细节
-想了解更多前端实现细节？查看 [技术栈](/tech-stack/) 或 [GitHub 源代码](https://github.com/wych1987/tianjiyao-ai-fortune)。
+::: tip 💡 延伸阅读与体验
+想了解更多全栈技术选型？查看 [技术栈详解](/tech-stack/)，或前往 [天机爻主站](https://tianjiyao.com/zh?utm_source=docs&utm_medium=architecture&utm_campaign=frontend) 实际体验前端交互与排盘渲染效果。
 :::

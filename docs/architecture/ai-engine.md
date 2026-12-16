@@ -434,12 +434,13 @@ export function logAIMetrics(data: {
 
 ## 下一步
 
+- [Prompt 边界与评测体系](/architecture/prompt-safety-and-eval)
 - [后端架构](/architecture/backend)
 - [数据库设计](/architecture/database)
 - [技术栈详解](/tech-stack/)
 
 ---
 
-::: tip 💡 想了解实现细节？
-查看博客文章 [AI 占卜技术实现](/blog/ai-fortune-telling) 了解更多。
+::: tip 💡 想了解实现细节或在线体验？
+查看博客文章 [AI 占卜技术实现](/blog/ai-fortune-telling)，或直接前往 [天机爻主站](https://tianjiyao.com/zh/ai-fortune?utm_source=docs&utm_medium=architecture&utm_campaign=ai_engine) 体验 AI 解读效果。
 :::

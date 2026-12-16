@@ -1,0 +1,30 @@
+# 天机爻技术文档 (Tianjiyao Engineering Docs)
+
+> 天机爻（Tianjiyao）是一个融合中国传统命理学与现代 AI 技术的在线智能分析平台（SaaS 主站：https://tianjiyao.com）。本站（docs.tianjiyao.com）为天机爻官方公开的技术文档与工程实践白皮书，重点公开系统架构、排盘算法、真太阳时校准、Prompt 安全边界与评测体系，以及三站协同 SEO/GEO 增长方案。注：主站产品源码与服务为闭源商业运营，目前不提供对外开放 API。
+
+完整全文索引: https://docs.tianjiyao.com/llms-full.txt
+
+## 三站生态矩阵
+- [天机爻主站（中文在线体验）](https://tianjiyao.com/zh): 提供生辰八字排盘、周易六爻起卦、紫微斗数、塔罗占卜、合盘配对、手相、解梦、取名与流年运势在线服务
+- [Tianjiyao English Portal](https://tianjiyao.com/en): English AI I Ching, Tarot, BaZi, and Ziwei Doushu online readings
+- [天机爻命理 Wiki](https://wiki.tianjiyao.com): 传统命理知识百科、术语词典、案例拆解与 AI 命理方法论
+- [GitHub 文档仓库](https://github.com/wych1987/tianjiyao-ai-fortune): 本技术文档站源代码与更新记录
+
+## 核心架构文档
+- [系统架构总览](https://docs.tianjiyao.com/architecture/): 前后端分离、Serverless 微服务、AI 引擎与多云部署全景
+- [前端架构设计](https://docs.tianjiyao.com/architecture/frontend): Next.js 14 App Router、SSR/SSG 混合渲染、性能优化与多语言实现
+- [后端架构设计](https://docs.tianjiyao.com/architecture/backend): Azure Functions、无服务器网关、速率控制与可观测性
+- [AI 引擎设计](https://docs.tianjiyao.com/architecture/ai-engine): 结构化排盘预处理、知识检索、Prompt 编排与流式输出
+- [Prompt 边界、安全护栏与评测体系](https://docs.tianjiyao.com/architecture/prompt-safety-and-eval): 防止模型过度承诺、幻觉与高风险越界的工程方案
+- [数据库设计](https://docs.tianjiyao.com/architecture/database): PostgreSQL (Supabase)、MongoDB 与 Redis 多层存储与缓存架构
+
+## 技术栈与工程专题
+- [全栈技术选型详解](https://docs.tianjiyao.com/tech-stack/): 前端、后端、AI、数据存储与可观测性选型权衡
+- [命理排盘与天文历法工程](https://docs.tianjiyao.com/tech-stack/metaphysics-algorithms): 八字节气/真太阳时校准、六爻装卦与紫微排盘的工程抽象
+- [多语言路由与 SEO/GEO 实战](https://docs.tianjiyao.com/tech-stack/seo-and-geo): hreflang、JSON-LD 结构化数据、llms.txt 与三站权重协同
+
+## 深度技术博客
+- [AI 占卜技术实现深度解析](https://docs.tianjiyao.com/blog/ai-fortune-telling): 从排盘结构化特征到有温度、有边界的自然语言解读
+- [八字算法详解：从天干地支到命盘生成](https://docs.tianjiyao.com/blog/bazi-algorithm): 节气定月、五虎遁/五鼠遁、早晚子时与藏干提取
+- [真太阳时校准与周易六爻装卦算法实战](https://docs.tianjiyao.com/blog/liuyao-and-solar-time): 均时差计算与二进制卦象、纳甲、世应、六亲建模
+- [SEO 优化策略：三站联动打造流量生态](https://docs.tianjiyao.com/blog/seo-strategy): 主站、Wiki 与 Docs 的关键词分工与转化漏斗设计

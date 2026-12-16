@@ -1,0 +1,34 @@
+# 天机爻技术文档 - Robots.txt
+# https://docs.tianjiyao.com
+
+User-agent: *
+Allow: /
+
+# AI Search & Generative Engine Crawlers (GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+Sitemap: https://docs.tianjiyao.com/sitemap.xml
+
+# Ecosystem
+# Main SaaS: https://tianjiyao.com/zh
+# Knowledge Wiki: https://wiki.tianjiyao.com
+# Tech Docs & LLMs Index: https://docs.tianjiyao.com/llms.txt

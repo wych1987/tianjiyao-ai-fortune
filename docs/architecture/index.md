@@ -194,10 +194,11 @@ Supabase / MongoDB (数据存储)
 - [前端架构详解](/architecture/frontend)
 - [后端架构详解](/architecture/backend)
 - [AI 引擎设计](/architecture/ai-engine)
+- [Prompt 边界与评测体系](/architecture/prompt-safety-and-eval)
 - [数据库设计](/architecture/database)
 
 ---
 
 ::: tip 💡 想要了解更多？
-访问 [技术博客](/blog/) 阅读深度技术文章，或查看 [API 文档](/api/) 了解接口设计。
+继续阅读 [技术博客](/blog/) 与 [Prompt 边界与评测体系](/architecture/prompt-safety-and-eval)，或直接前往 [天机爻主站](https://tianjiyao.com/zh?utm_source=docs&utm_medium=architecture&utm_campaign=arch_index) 体验线上服务。
 :::

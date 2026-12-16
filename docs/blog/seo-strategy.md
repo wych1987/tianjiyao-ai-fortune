@@ -19,20 +19,22 @@ description: SEO 优化策略复盘，梳理主站、wiki 与 docs 的内容分�
 
 ## 三站架构
 
-### 1. 主站（www.tianjiyao.com）
+### 1. 主站（tianjiyao.com）
 
-**定位：** 产品核心页面  
-**目标用户：** C端用户  
-**关键词策略：** 商业关键词
+**定位：** 产品核心页面（`www.tianjiyao.com` 301 规范化重定向至 `tianjiyao.com`）  
+**目标用户：** C端用户（简中 `/zh`、繁中 `/zh-TW`、英文 `/en`）  
+**关键词策略：** 商业与工具型关键词
 
 **页面结构：**
 ```
-/                     -> 首页（品牌词）
-/bazi                 -> 八字排盘（核心功能词）
-/ziwei                -> 紫微斗数（长尾词）
-/compatibility        -> 合婚配对（长尾词）
-/blog                 -> 内容营销
-/about                -> 关于我们（品牌词）
+/zh                   -> 中文首页（品牌词）
+/zh/bazi              -> 八字排盘（核心功能词）
+/zh/ai-divination     -> 周易六爻起卦（核心功能词）
+/zh/ziwei             -> 紫微斗数（长尾词）
+/zh/tarot             -> 塔罗在线占卜（长尾词）
+/zh/hepan             -> 合盘配对（长尾词）
+/zh/blog              -> 内容营销
+/zh/about-tianjiyao   -> 关于我们（品牌词）
 ```
 
 **SEO 配置：**
@@ -46,7 +48,7 @@ description: SEO 优化策略复盘，梳理主站、wiki 与 docs 的内容分�
   <!-- Open Graph -->
   <meta property="og:title" content="天机爻 - AI智能命理分析平台" />
   <meta property="og:description" content="融合传统命理与人工智能" />
-  <meta property="og:image" content="https://www.tianjiyao.com/og-image.jpg" />
+  <meta property="og:image" content="https://tianjiyao.com/img/search-previews/home-v2-og.png" />
   
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -54,13 +56,8 @@ description: SEO 优化策略复盘，梳理主站、wiki 与 docs 的内容分�
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "天机爻",
-    "url": "https://www.tianjiyao.com",
-    "applicationCategory": "LifestyleApplication",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "CNY"
-    }
+    "url": "https://tianjiyao.com",
+    "applicationCategory": "LifestyleApplication"
   }
   </script>
 </Head>
@@ -76,18 +73,19 @@ description: SEO 优化策略复盘，梳理主站、wiki 与 docs 的内容分�
 
 **页面结构：**
 ```
-/getting-started      -> 新手入门（"如何使用八字排盘"）
-/bazi-guide           -> 八字指南（"八字怎么看"）
-/ziwei-guide          -> 紫微指南（"紫微斗数入门"）
-/faq                  -> 常见问题（"八字准不准"）
-/glossary             -> 术语表（"天干地支是什么"）
+/bazi/four-pillars.html        -> 四柱排盘详解
+/bazi/ten-gods.html            -> 八字十神详解
+/ziwei/stars.html              -> 紫微十四主星解析
+/yijing/hexagrams.html         -> 六十四卦详解
+/practice/learning-map.html    -> 统一学习地图
+/ai/                           -> AI 与传统玄学方法论
 ```
 
 **内容策略：**
 - ✅ 回答用户搜索的问题
-- ✅ 详细的图文教程
-- ✅ 视频嵌入（YouTube/Bilibili）
-- ✅ 内链到主站功能页
+- ✅ 详细的体系化教程与命例拆解
+- ✅ 内链到主站对应工具页（如 `/zh/bazi`、`/zh/ziwei`、`/zh/ai-divination`）
+- ✅ 明确编校标准与免责声明（`about.html`）
 
 **示例页面：**
 ```markdown
@@ -99,29 +97,29 @@ description: SEO 优化策略复盘，梳理主站、wiki 与 docs 的内容分�
 
 ## 2. 如何排盘？
 
-访问 [天机爻八字排盘](https://www.tianjiyao.com/bazi)，输入生日信息...
+访问 [天机爻八字排盘](https://tianjiyao.com/zh/bazi)，输入生日信息...
 
 ## 3. 命盘解读
 
 ### 日主（日柱天干）
 日主代表自己，是八字的核心...
 
-[立即体验 →](https://www.tianjiyao.com/bazi)
+[立即体验 →](https://tianjiyao.com/zh/bazi)
 ```
 
 ---
 
 ### 3. 技术文档站（docs.tianjiyao.com）
 
-**定位：** 开发者文档  
-**目标用户：** 开发者、技术博主、求职者  
-**关键词策略：** 技术关键词
+**定位：** 公开技术白皮书与工程博客（主站闭源，不对外开放商业 API）  
+**目标用户：** 开发者、AI 工程师、技术决策者  
+**关键词策略：** 技术与工程关键词
 
 **页面结构：**
 ```
-/architecture         -> 架构设计（"Next.js 架构"）
-/api                  -> API 文档（"八字 API"）
-/blog                 -> 技术博客（"AI 算法实现"）
+/architecture         -> 架构设计与 AI 安全边界
+/tech-stack           -> 全栈选型、排盘算法与 SEO/GEO 工程
+/blog                 -> 技术博客（真太阳时、六爻与八字算法、SEO 实践）
 ```
 
 **SEO 优势：**
@@ -254,7 +252,7 @@ keywords: 八字, 八字入门, 如何看八字, 八字教程
 
 ## 快速上手
 
-想快速体验？访问 [天机爻八字排盘](https://www.tianjiyao.com/bazi)...
+想快速体验？访问 [天机爻八字排盘](https://tianjiyao.com/zh/bazi)...
 ```
 
 ---
@@ -262,26 +260,25 @@ keywords: 八字, 八字入门, 如何看八字, 八字教程
 ### 3. Docs 技术内容
 
 **文章类型：**
-- 架构设计文档
-- API 使用教程
-- 算法实现详解
-- 性能优化案例
+- 架构设计文档与 AI 安全护栏白皮书
+- 历法与排盘算法实现详解
+- 性能优化与 SEO/GEO 案例
 
 **示例：**
 ```markdown
-# 如何用 OpenAI GPT-4 实现 AI 算命？
+# 如何用大语言模型实现 AI 命理解读？
 
 ## 系统架构
 
 [架构图]
 
-## Prompt 设计
+## Prompt 边界设计
 
-我们使用以下 prompt 结构：
+我们在注入确定性排盘 JSON 后，通过系统指令约束输出边界：
 
 \`\`\`typescript
 const prompt = `
-你是一位精通中国传统命理的大师。
+你是一位精通中国传统命理的 AI 分析助手。
 
 用户信息：
 - 八字：${bazi}
@@ -289,19 +286,18 @@ const prompt = `
 
 请分析用户的：
 1. 性格特点
-2. 事业运势
-3. 感情运势
+2. 事业方向
+3. 关系沟通模式
 
 分析时要：
-- 基于传统命理知识
-- 结合现代心理学
-- 语气温和，给出建议
+- 严格基于传入的排盘 JSON，不得自行编造干支
+- 语气温和理性，不输出恐吓性绝对断言
 `;
 \`\`\`
 
-## 完整代码
+## 技术文档仓库
 
-查看 [GitHub 仓库](https://github.com/tianjiyao/ai-fortune)
+查看 [GitHub 技术文档仓库](https://github.com/wych1987/tianjiyao-ai-fortune)
 ```
 
 ---
@@ -311,26 +307,15 @@ const prompt = `
 ### 1. Sitemap 生成
 
 ```typescript
-// next-sitemap.config.js
-module.exports = {
-  siteUrl: 'https://www.tianjiyao.com',
-  generateRobotsTxt: true,
-  sitemapSize: 7000,
-  changefreq: 'daily',
-  priority: 0.7,
-  exclude: ['/admin/*', '/api/*'],
-  
-  // 动态路由
-  additionalPaths: async (config) => {
-    const posts = await getAllBlogPosts();
-    return posts.map(post => ({
-      loc: `/blog/${post.slug}`,
-      changefreq: 'weekly',
-      priority: 0.8,
-      lastmod: post.updatedAt,
-    }));
-  },
-};
+// app/sitemap.ts (Next.js App Router)
+export default async function sitemap() {
+  const baseUrl = 'https://tianjiyao.com';
+  return [
+    { url: `${baseUrl}/zh`, changeFrequency: 'daily', priority: 1.0 },
+    { url: `${baseUrl}/zh-TW`, changeFrequency: 'daily', priority: 1.0 },
+    { url: `${baseUrl}/en`, changeFrequency: 'daily', priority: 1.0 },
+  ];
+}
 ```
 
 ---
@@ -338,13 +323,13 @@ module.exports = {
 ### 2. Robots.txt
 
 ```txt
-# www.tianjiyao.com/robots.txt
+# tianjiyao.com/robots.txt
 User-agent: *
 Allow: /
-Disallow: /admin/
 Disallow: /api/
+Disallow: /auth/
 
-Sitemap: https://www.tianjiyao.com/sitemap.xml
+Sitemap: https://tianjiyao.com/sitemap.xml
 ```
 
 ```txt
@@ -373,20 +358,10 @@ Sitemap: https://docs.tianjiyao.com/sitemap.xml
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "天机爻",
-  "url": "https://www.tianjiyao.com",
+  "url": "https://tianjiyao.com",
   "description": "AI智能命理分析平台",
   "applicationCategory": "LifestyleApplication",
-  "operatingSystem": "Web",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "CNY"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "1250"
-  }
+  "operatingSystem": "Web"
 }
 ```
 
@@ -426,28 +401,28 @@ Sitemap: https://docs.tianjiyao.com/sitemap.xml
 
 **主站 → Wiki：**
 ```html
-<a href="https://wiki.tianjiyao.com/bazi-guide">
-  不知道如何看八字？查看新手教程 →
+<a href="https://wiki.tianjiyao.com/bazi/four-pillars.html">
+  想了解四柱排盘原理？查看 Wiki 教程 →
 </a>
 ```
 
 **Wiki → 主站：**
 ```html
-<a href="https://www.tianjiyao.com/bazi">
-  立即体验免费八字排盘 →
+<a href="https://tianjiyao.com/zh/bazi">
+  立即体验八字排盘 →
 </a>
 ```
 
 **Docs → 主站：**
 ```html
-<a href="https://www.tianjiyao.com">
+<a href="https://tianjiyao.com/zh">
   访问天机爻主站
 </a>
 ```
 
 **权重传递：**
-- 主站（DA 最高）→ 分发权重到 wiki 和 docs
-- Wiki 和 docs 的流量 → 引导到主站转化
+- 主站（DA 最高）→ 分发权重与流量到 wiki 和 docs
+- Wiki 和 docs 的长尾技术/知识流量 → 精准回流至主站工具页转化
 
 ---
 
@@ -458,14 +433,14 @@ Sitemap: https://docs.tianjiyao.com/sitemap.xml
 **发布平台：**
 - ✅ 掘金（juejin.cn）
 - ✅ 思否（segmentfault.com）
-- ✅ CSDN（csdn.net）
+- ✅ Dev.to / Hashnode（英文工程复盘）
 - ✅ 知乎（zhihu.com）
 - ✅ V2EX（v2ex.com）
 
 **策略：**
-- 发布技术文章，附带 docs 链接
-- 参与讨论，自然提及项目
-- 开源项目展示
+- 发布真太阳时校准、排盘算法、AI 护栏实战文章，附带 docs 链接
+- 参与讨论，自然分享架构思路与线上体验入口
+- 通过 GitHub 公开技术白皮书建立工程可信度
 
 ---
 
@@ -677,24 +652,24 @@ Sitemap: https://docs.tianjiyao.com/sitemap.xml
 
 ## 💫 访问天机爻
 
-SEO 的最终目的是为产品带来流量，来看看我们优化的成果吧！
+SEO 与 GEO 的最终目的是为产品带来高意向流量，欢迎亲自体验天机爻主站并阅读更多工程专题！
 
 ::: tip 🎯 体验产品
-👉 **[访问天机爻主站](https://www.tianjiyao.com)** 
+👉 **[访问天机爻主站（tianjiyao.com）](https://tianjiyao.com/zh?utm_source=docs&utm_medium=blog&utm_campaign=seo-strategy)**
 
 🌐 三站生态系统：
-- 🏠 **[主站 www](https://www.tianjiyao.com)** - 产品体验
-- 📖 **[用户文档 wiki](https://wiki.tianjiyao.com)** - 使用教程
-- 💻 **[技术文档 docs](https://docs.tianjiyao.com)** - 开发者资源
+- 🏠 **[主站 tianjiyao.com](https://tianjiyao.com/zh?utm_source=docs&utm_medium=blog&utm_campaign=seo-strategy)** - 产品体验与工具入口
+- 📖 **[命理 Wiki](https://wiki.tianjiyao.com/?utm_source=docs&utm_medium=blog&utm_campaign=seo-strategy)** - 体系教程与案例百科
+- 💻 **[技术文档 docs](https://docs.tianjiyao.com)** - 架构、算法与工程实践
 :::
 
 ---
 
 ## 相关链接
 
-- [架构设计](/architecture/)
-- [技术栈选择](/tech-stack/)
-- [API 文档](/api/)
+- [系统架构设计](/architecture/)
+- [多语言与 SEO/GEO 工程](/tech-stack/seo-and-geo)
+- [真太阳时与六爻算法实战](/blog/liuyao-and-solar-time)
 - [更多技术博客](/blog/)
 
 ---

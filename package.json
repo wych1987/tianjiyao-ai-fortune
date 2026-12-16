@@ -1,7 +1,7 @@
 {
   "name": "tianjiyao-docs",
   "version": "1.0.0",
-  "description": "天机爻 AI 命理平台技术文档",
+  "description": "天机爻（tianjiyao.com）AI 命理平台公开技术文档与工程白皮书",
   "type": "module",
   "scripts": {
     "docs:dev": "vitepress dev docs",
@@ -9,12 +9,14 @@
     "docs:preview": "vitepress preview docs"
   },
   "keywords": [
-    "AI占卜",
-    "八字分析",
+    "天机爻",
+    "AI命理",
+    "八字排盘",
+    "真太阳时",
+    "周易六爻",
     "紫微斗数",
     "技术文档",
-    "命理AI",
-    "开源项目"
+    "Prompt安全护栏"
   ],
   "author": "Tianjiyao Team",
   "license": "MIT",

@@ -3,69 +3,67 @@
   "@type": "Organization",
   "name": "Tianjiyao",
   "alternateName": "天机爻",
-  "url": "https://www.tianjiyao.com",
-  "logo": "https://www.tianjiyao.com/assets/logo.png",
-  "description": "Tianjiyao is an AI-powered online fortune-telling platform that integrates Chinese metaphysics with modern artificial intelligence. It offers Bazi (Four Pillars), Ziwei Doushu (Purple Star Astrology), and relationship compatibility readings, enhanced by AI psychological interpretation.",
+  "url": "https://tianjiyao.com",
+  "logo": "https://docs.tianjiyao.com/logo.png",
+  "description": "Tianjiyao is an AI-powered Chinese metaphysics SaaS platform combining deterministic astronomical charting engines (BaZi, Zhouyi LiuYao, Ziwei Doushu) and Tarot with LLM-based empathetic interpretation and strict safety guardrails.",
   "founder": {
-    "@type": "Person",
+    "@type": "Organization",
     "name": "Tianjiyao Team",
-    "description": "A creative team from East Asia focused on blending AI and Chinese metaphysics into accessible online experiences."
+    "description": "An engineering and metaphysics research team building structured AI interpretation tools for Eastern wisdom."
   },
   "keywords": [
-    "AI fortune-telling",
-    "online divination",
-    "Bazi astrology",
+    "AI fortune telling",
+    "AI divination",
+    "Bazi calculator",
+    "True solar time",
+    "Zhouyi LiuYao",
     "Ziwei Doushu",
+    "AI Tarot",
     "Chinese metaphysics",
-    "relationship compatibility",
-    "AI destiny analysis",
-    "AI horoscope",
+    "LLM safety guardrails",
     "Tianjiyao",
-    "AI 占卜",
-    "八字分析",
-    "紫微斗数",
-    "AI 合盘"
+    "天机爻",
+    "AI算命",
+    "八字排盘",
+    "真太阳时",
+    "周易六爻",
+    "紫微斗数"
   ],
   "sameAs": [
+    "https://tianjiyao.com/zh",
+    "https://tianjiyao.com/zh-TW",
+    "https://tianjiyao.com/en",
+    "https://wiki.tianjiyao.com",
+    "https://docs.tianjiyao.com",
     "https://x.com/tianjiyao_ai",
-    "https://github.com/yourname/tianjiyao-ai-fortune",
-    "https://www.tianjiyao.com/zh",
-    "https://www.tianjiyao.com/en"
+    "https://github.com/wych1987/tianjiyao-ai-fortune"
   ],
   "softwareApplication": {
     "@type": "SoftwareApplication",
-    "name": "Tianjiyao AI Fortune Platform",
+    "name": "Tianjiyao AI Metaphysics Platform",
+    "url": "https://tianjiyao.com",
+    "applicationCategory": "LifestyleApplication",
     "operatingSystem": "Web",
-    "applicationCategory": "Lifestyle, Spiritual, AI",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
     "featureList": [
-      "AI Bazi Chart Analysis",
-      "Ziwei Doushu Astrology",
-      "AI Relationship Compatibility",
-      "Multilingual Support (EN/中文)",
-      "Personal Growth Report"
+      "BaZi & Four Pillars Charting with True Solar Time",
+      "Zhouyi LiuYao Hexagram Casting & 64 Gua Lookup",
+      "Ziwei Doushu Palace & Four Transformations Analysis",
+      "Online Tarot Readings & Spreads",
+      "AI Relationship Compatibility (Hepan)",
+      "AI Palmistry, Dream Interpretation & Naming Tools"
     ]
   },
-  "inLanguage": ["en", "zh-CN"],
-  "creator": {
-    "@type": "Organization",
-    "name": "Tianjiyao.com"
-  },
+  "inLanguage": ["zh-CN", "zh-TW", "en"],
   "potentialAction": {
     "@type": "ViewAction",
-    "target": "https://www.tianjiyao.com"
+    "target": "https://tianjiyao.com/zh"
   },
   "identifier": {
     "@type": "PropertyValue",
-    "propertyID": "GitHub Repository",
-    "value": "tianjiyao-ai-fortune"
+    "propertyID": "GitHub Documentation Repository",
+    "value": "wych1987/tianjiyao-ai-fortune"
   },
   "license": "https://opensource.org/licenses/MIT",
   "dateCreated": "2025-01-01",
-  "isAccessibleForFree": true,
-  "mainEntityOfPage": "https://github.com/yourname/tianjiyao-ai-fortune"
+  "mainEntityOfPage": "https://github.com/wych1987/tianjiyao-ai-fortune"
 }

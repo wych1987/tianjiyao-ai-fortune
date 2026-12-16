@@ -542,13 +542,13 @@ describe('Bazi Calculation', () => {
 
 学完算法原理，想看看实际效果吗？
 
-::: tip 🎯 免费使用
-👉 **[访问天机爻 - 在线八字排盘](https://www.tianjiyao.com/bazi)** 
+::: tip 🎯 在线体验
+👉 **[访问天机爻 - 在线八字排盘](https://tianjiyao.com/zh/bazi?utm_source=docs&utm_medium=blog&utm_campaign=bazi-algorithm)**
 
 ✨ 功能特色：
-- ⚡ **秒级计算** - 精准的天干地支推算
-- 🎨 **可视化命盘** - 直观的图表展示
-- 🤖 **AI 智能解读** - GPT-4 深度分析
+- ⚡ **秒级计算** - 精准的天干地支推算与真太阳时校准
+- 🎨 **可视化命盘** - 直观的五行与大运流年展示
+- 🤖 **AI 智能解读** - 基于确定性排盘的结构化解析
 - 📱 **响应式设计** - 手机/电脑完美适配
 :::
 
@@ -556,9 +556,9 @@ describe('Bazi Calculation', () => {
 
 ## 相关链接
 
-- [架构设计](/architecture/)
-- [AI 引擎](/architecture/ai-engine)
-- [八字 API 文档](/api/bazi)
+- [系统架构设计](/architecture/)
+- [排盘算法与真太阳时校准](/tech-stack/metaphysics-algorithms)
+- [真太阳时与六爻装卦实战](/blog/liuyao-and-solar-time)
 - [更多技术博客](/blog/)
 
 ---

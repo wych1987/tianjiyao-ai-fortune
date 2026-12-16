@@ -1,308 +1,132 @@
-# 📝 博客文章 CTA 模板
+# 📝 博客与分发文章 CTA 模板
 
-在每篇博客文章底部，建议添加以下 CTA（Call-to-Action）区块来引导流量到主站。
+在技术博客文章或外部社区文章底部，使用以下标准 CTA 区块引导流量回流至 **天机爻主站（`tianjiyao.com`）**、**命理 Wiki（`wiki.tianjiyao.com`）** 与 **技术文档站（`docs.tianjiyao.com`）**。
+
+> 所有导流链接均应携带 UTM 参数，便于在 Google Analytics / PostHog 中评估各文章与渠道的转化效率。
 
 ---
 
-## 🎯 基础模板（通用）
+## 🎯 模板 1：通用技术文章文末 CTA（Docs 站内）
 
 ```markdown
 ---
 
 ## 💫 体验天机爻
 
-读完技术实现，想亲自体验吗？
+读完技术实现，想亲自验证排盘精度与 AI 解读效果？
 
-::: tip 🎯 免费体验
-👉 **[立即访问天机爻主站](https://www.tianjiyao.com)** 
+::: tip 🎯 免费在线体验
+👉 **[立即访问天机爻主站](https://tianjiyao.com/zh?utm_source=docs&utm_medium=blog&utm_campaign=ARTICLE_SLUG)**
 
-✨ 功能亮点：
-- 🔮 **八字排盘** - 精准的命理计算
-- 🌟 **AI 深度解读** - GPT-4 驱动的智能分析
-- 💕 **合婚配对** - 多维度关系匹配
-- 📊 **可视化报告** - 清晰易懂的图表展示
+✨ 线上已开放能力：
+- 🔮 **[生辰八字排盘](https://tianjiyao.com/zh/bazi?utm_source=docs&utm_medium=blog&utm_campaign=ARTICLE_SLUG)** — 含真太阳时校准、五行十神与大运流年
+- ☯️ **[周易六爻起卦](https://tianjiyao.com/zh/ai-divination?utm_source=docs&utm_medium=blog&utm_campaign=ARTICLE_SLUG)** — 铜钱起卦、本变互卦与六十四卦对照
+- 🌟 **[紫微斗数排盘](https://tianjiyao.com/zh/ziwei?utm_source=docs&utm_medium=blog&utm_campaign=ARTICLE_SLUG)** — 十二宫位与四化星曜解析
+- 💕 **[AI 合盘配对](https://tianjiyao.com/zh/hepan?utm_source=docs&utm_medium=blog&utm_campaign=ARTICLE_SLUG)** — 情感、合作与关系契合度分析
 :::
 
 ---
 
 ## 相关链接
 
-- [架构设计](/architecture/)
-- [技术栈选择](/tech-stack/)
-- [API 文档](/api/)
+- [系统架构设计](/architecture/)
+- [Prompt 边界与评测体系](/architecture/prompt-safety-and-eval)
+- [排盘算法与真太阳时校准](/tech-stack/metaphysics-algorithms)
 - [更多技术博客](/blog/)
 
 ---
 
 ::: info 📬 加入讨论
-对技术实现有疑问？欢迎在 [GitHub Discussions](https://github.com/wych1987/tianjiyao-ai-fortune/discussions) 交流！
+对算法或工程细节有想法？欢迎前往 [GitHub Discussions](https://github.com/wych1987/tianjiyao-ai-fortune/discussions) 交流！
 :::
 ```
 
 ---
 
-## 🎨 变体 1：针对八字算法文章
+## 🎨 模板 2：针对八字 / 真太阳时 / 历法文章
 
 ```markdown
 ---
 
-## 💫 在线体验八字排盘
+## 💫 在线体验八字排盘与真太阳时校准
 
-学完算法原理，想看看实际效果吗？
+看完算法原理，可以直接用真实出生地经度对比看看排盘差异：
 
 ::: tip 🎯 免费使用
-👉 **[访问天机爻 - 在线八字排盘](https://www.tianjiyao.com/bazi)** 
+👉 **[天机爻 - 在线八字排盘](https://tianjiyao.com/zh/bazi?utm_source=docs&utm_medium=blog&utm_campaign=bazi-article)**  
+👉 **[四柱干支推算器（含真太阳时）](https://tianjiyao.com/zh/bazi/four-pillars-calculator?utm_source=docs&utm_medium=blog&utm_campaign=bazi-article)**
 
-✨ 功能特色：
-- ⚡ **秒级计算** - 精准的天干地支推算
-- 🎨 **可视化命盘** - 直观的图表展示
-- 🤖 **AI 智能解读** - GPT-4 深度分析
-- 📱 **响应式设计** - 手机/电脑完美适配
+✨ 工程亮点：
+- ⚡ **确定性计算** — 节气交接、均时差与经度差纯代码推算
+- 🤖 **约束型 AI 解读** — 严格基于传入盘面 JSON，不编造干支
+- 📖 **知识延伸** — 配套阅读 [Wiki 八字中心](https://wiki.tianjiyao.com/bazi/)
 :::
 ```
 
 ---
 
-## 🎨 变体 2：针对 AI 技术文章
+## 🎨 模板 3：针对周易六爻 / 占卜 / 塔罗文章
 
 ```markdown
 ---
 
-## 💫 体验 AI 命理分析
+## 💫 在线体验周易六爻起卦
 
-想看看 GPT-4 如何解读命盘吗？
+::: tip 🎯 免费在线起卦
+👉 **[天机爻 - 周易六爻起卦](https://tianjiyao.com/zh/ai-divination?utm_source=docs&utm_medium=blog&utm_campaign=liuyao-article)**  
+👉 **[易经六十四卦全查询](https://tianjiyao.com/zh/64-gua?utm_source=docs&utm_medium=blog&utm_campaign=liuyao-article)**
+
+✨ 功能特点：
+- 🪙 **完整纳甲装卦** — 自动生成本卦、变卦、互卦、世应、六亲与六神
+- 📖 **原理速查** — 配合 [Wiki 周易六爻教程](https://wiki.tianjiyao.com/yijing/) 阅读
+:::
+```
+
+---
+
+## 🎨 模板 4：针对 AI 引擎 / Prompt 安全边界文章
+
+```markdown
+---
+
+## 💫 体验有边界的 AI 命理对话
+
+想看看四层安全护栏和结构化知识注入在实际交互中的表现？
 
 ::: tip 🎯 立即体验
-👉 **[天机爻 AI 解读](https://www.tianjiyao.com)** 
+👉 **[天机爻 AI 问卦对话](https://tianjiyao.com/zh/chat?utm_source=docs&utm_medium=blog&utm_campaign=ai-guardrails)**
 
-🤖 AI 特色：
-- 💭 **智能对话** - 自然语言交互
-- 🎯 **个性化分析** - 基于你的命盘定制
-- 🌈 **温暖解读** - 富有同理心的表达
-- ⚡ **实时流式输出** - 像真人一样思考
+🤖 工程特性：
+- 🛡️ **防幻觉机制** — 排盘与解读分离，模型禁止自行推算干支
+- 🌈 **温和理性表达** — 避免恐吓式绝对断言，给出可执行建议
+- ⚖️ **明确服务边界** — 坚持传统文化与自我认知定位，不越界替代专业建议
 :::
 ```
 
 ---
 
-## 🎨 变体 3：针对架构/技术栈文章
+## 🎨 模板 5：外部技术社区转发文末模板（掘金 / 知乎 / V2EX / Dev.to）
+
+> 注意：掘金、V2EX、知乎等平台对外链审核较严，正文中技术干货必须占 90% 以上，只在文末放 1-2 个克制且真实的参考链接。
 
 ```markdown
 ---
 
-## 💫 查看实际应用
+关于这套确定性排盘内核与 AI 安全护栏的完整架构细节、测试用例和三站 SEO/GEO 方案，我都整理在了公开的技术文档站和 GitHub 文档仓库里：
 
-想看看这些技术在生产环境的效果吗？
+- 技术白皮书与算法笔记：[https://docs.tianjiyao.com](https://docs.tianjiyao.com?utm_source=COMMUNITY&utm_medium=post&utm_campaign=CAMPAIGN)
+- GitHub 文档仓库：[https://github.com/wych1987/tianjiyao-ai-fortune](https://github.com/wych1987/tianjiyao-ai-fortune)
+- 在线工具主站（可免费体验八字/六爻/紫微/塔罗）：[https://tianjiyao.com/zh](https://tianjiyao.com/zh?utm_source=COMMUNITY&utm_medium=post&utm_campaign=CAMPAIGN)
 
-::: tip 🎯 访问主站
-👉 **[www.tianjiyao.com](https://www.tianjiyao.com)** 
-
-🏗️ 技术亮点：
-- ⚡ **高性能** - Next.js 14 + SSR/SSG
-- 🔒 **安全可靠** - Azure 企业级云服务
-- 📱 **响应式** - 完美适配各种设备
-- 🎨 **现代 UI** - Tailwind CSS + Framer Motion
-:::
+欢迎在评论区或 GitHub Discussions 交流探讨实现细节，如果觉得思路有参考价值，欢迎给文档仓库点个 Star。
 ```
 
 ---
 
-## 🎨 变体 4：针对 SEO/营销文章
-
-```markdown
----
-
-## 💫 访问天机爻
-
-SEO 的最终目的是为产品带来流量，来看看我们优化的成果吧！
-
-::: tip 🎯 体验产品
-👉 **[访问天机爻主站](https://www.tianjiyao.com)** 
-
-🌐 三站生态系统：
-- 🏠 **[主站 www](https://www.tianjiyao.com)** - 产品体验
-- 📖 **[用户文档 wiki](https://wiki.tianjiyao.com)** - 使用教程
-- 💻 **[技术文档 docs](https://docs.tianjiyao.com)** - 开发者资源
-:::
-```
-
----
-
-## 🎨 变体 5：针对 API 文档文章
-
-```markdown
----
-
-## 💫 使用 API
-
-想通过 API 集成命理功能到你的应用？
-
-::: tip 🎯 开始集成
-👉 **[查看完整 API 文档](https://docs.tianjiyao.com/api/)** 
-
-📡 API 特性：
-- 🔐 **JWT 认证** - 安全可靠
-- ⚡ **高性能** - 响应时间 < 200ms
-- 📊 **完整文档** - 包含多语言示例
-- 💰 **免费额度** - 每月 1000 次调用
-
-或访问 **[主站](https://www.tianjiyao.com)** 直接体验功能。
-:::
-```
-
----
-
-## 📐 使用原则
-
-### ✅ DO（推荐做法）
-
-1. **每篇文章必有 CTA**
-   - 引导读者采取行动
-   - 降低跳出率
-
-2. **CTA 与内容相关**
-   - 算法文章 → 八字排盘页面
-   - AI 文章 → AI 解读功能
-   - 架构文章 → 主站首页
-
-3. **突出价值而非硬广**
-   - ✅ "想看看实际效果吗？"
-   - ❌ "点击这里！立即购买！"
-
-4. **使用视觉元素**
-   - Emoji 图标 🎯✨💫
-   - VitePress 的 tip/info 样式
-   - 简洁的列表
-
-5. **提供多个 CTA**
-   - 主 CTA：访问主站
-   - 次 CTA：相关文档链接
-   - 社区 CTA：GitHub Discussions
-
-### ❌ DON'T（避免的做法）
-
-1. **不要过度推销**
-   - ❌ "限时优惠！立即抢购！"
-   - ❌ 过多的价格信息
-
-2. **不要打断阅读**
-   - ❌ 文章中间插入大段广告
-   - ✅ 只在文章结尾添加 CTA
-
-3. **不要跳转无关页面**
-   - ❌ 算法文章链接到合婚页面
-   - ✅ 保持 CTA 与内容相关
-
-4. **不要重复 CTA**
-   - ❌ 同一个链接出现 5 次
-   - ✅ 主 CTA 1 次 + 相关链接适量
-
----
-
-## 📊 效果追踪
-
-### 在 Google Analytics 中追踪
-
-在 CTA 链接中添加 UTM 参数：
-
-```markdown
-[访问天机爻](https://www.tianjiyao.com?utm_source=docs&utm_medium=blog&utm_campaign=ai-article)
-```
-
-### 推荐的 UTM 参数
-
-| 参数 | 值 | 说明 |
-|------|-----|------|
-| utm_source | `docs` | 来源：技术文档站 |
-| utm_medium | `blog` | 媒介：博客文章 |
-| utm_campaign | `ai-article` | 具体文章名 |
-
-### 监控指标
-
-- **点击率（CTR）**：点击次数 / 文章阅读次数
-  - 目标：5-10%
-
-- **转化率**：注册数 / CTA 点击数
-  - 目标：2-5%
-
-- **跳出率**：添加 CTA 后应降低
-  - 目标：从 70% → 50%
-
----
-
-## 🔄 更新频率
-
-- **新文章**：发布时必须包含 CTA
-- **旧文章**：每月回顾一次，优化 CTA 文案
-- **A/B 测试**：每季度测试不同 CTA 变体
-
----
-
-## 📝 快速创建清单
-
-写新博客时，使用此清单：
-
-- [ ] 选择合适的 CTA 模板
-- [ ] 根据文章主题调整 CTA 文案
-- [ ] 添加 UTM 参数（如果需要追踪）
-- [ ] 确保链接有效
-- [ ] 测试移动端显示效果
-- [ ] 提交前预览 CTA 样式
-
----
-
-## 🎯 示例：完整的文章结构
-
-```markdown
-# 文章标题
-
-## 引言
-...
-
-## 正文内容
-...
-
-## 总结
-...
-
----
-
-## 💫 体验天机爻
-
-读完技术实现，想亲自体验吗？
-
-::: tip 🎯 免费体验
-👉 **[立即访问天机爻主站](https://www.tianjiyao.com?utm_source=docs&utm_medium=blog&utm_campaign=article-name)** 
-
-✨ 功能亮点：
-- 🔮 **八字排盘** - 精准的命理计算
-- 🌟 **AI 深度解读** - GPT-4 驱动的智能分析
-:::
-
----
-
-## 相关链接
-
-- [架构设计](/architecture/)
-- [更多技术博客](/blog/)
-
----
-
-::: info 📬 加入讨论
-欢迎在 [GitHub Discussions](https://github.com/wych1987/tianjiyao-ai-fortune/discussions) 交流！
-:::
-```
-
----
-
-## 💡 最佳实践总结
-
-1. **CTA 位置**：文章底部，总结之后
-2. **CTA 数量**：1 个主 CTA + 相关链接
-3. **CTA 风格**：友好、价值导向、非强制
-4. **视觉设计**：使用 VitePress tip 样式 + Emoji
-5. **追踪优化**：添加 UTM 参数，定期查看数据
-
----
-
-**记住：好的 CTA 不是广告，而是为读者提供下一步行动的自然引导！** 🚀
+## 📊 标准 UTM 命名规范
+
+| 参数 | 建议取值 | 说明 |
+|-----|---------|------|
+| `utm_source` | `github` / `docs` / `wiki` / `juejin` / `v2ex` / `zhihu` / `devto` / `reddit` / `x` / `xiaohongshu` | 流量来源平台 |
+| `utm_medium` | `readme` / `blog` / `nav` / `footer` / `post` / `thread` / `directory` | 触达媒介形态 |
+| `utm_campaign` | 文章 slug 或活动代号，如 `liuyao-and-solar-time`、`launch_v1` | 具体内容或活动批次 |

@@ -509,13 +509,13 @@ async function abTest(chart: BaziChart) {
 读完技术实现，想亲自体验 AI 命理分析吗？
 
 ::: tip 🎯 免费体验
-👉 **[立即访问天机爻主站](https://www.tianjiyao.com)** 
+👉 **[立即访问天机爻主站](https://tianjiyao.com/zh/ai-fortune?utm_source=docs&utm_medium=blog&utm_campaign=ai-fortune-telling)**
 
 ✨ 功能亮点：
-- 🔮 **八字排盘** - 精准的命理计算
-- 🌟 **AI 深度解读** - GPT-4 驱动的智能分析
+- 🔮 **八字与六爻排盘** - 确定性天文历法计算
+- 🌟 **AI 深度解读** - 结合知识检索与安全护栏的智能分析
 - 💕 **合婚配对** - 多维度关系匹配
-- � **可视化报告** - 清晰易懂的图表展示
+- 📊 **可视化报告** - 清晰易懂的图表展示
 :::
 
 ---
@@ -523,8 +523,8 @@ async function abTest(chart: BaziChart) {
 ## 相关链接
 
 - [AI 引擎架构](/architecture/ai-engine)
+- [Prompt 边界与评测体系](/architecture/prompt-safety-and-eval)
 - [技术栈选型](/tech-stack/)
-- [API 文档](/api/)
 - [更多技术博客](/blog/)
 
 ---
